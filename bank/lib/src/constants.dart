@@ -1,6 +1,6 @@
 class AppConstants {
   static const String welcomeMessage = '=== Welcome to Northstar Bank ===';
-  static const String mainMenuTitle = '--- ACCOUNT MANAGEMENT ---';
+  static const String mainMenuTitle = '--- ACCOUNT MANAGEMENT. ---';
   static const String menuOption1 = '1. List accounts';
   static const String menuOption2 = '2. Open an account';
   static const String menuOption3 = '3. Show account data';
